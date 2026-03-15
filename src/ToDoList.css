@@ -1,0 +1,107 @@
+/* Page background */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+#to-do-list {
+    background: #ffffff;
+    width: 420px;
+    padding: 25px 30px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+#headingToDo {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    letter-spacing: 1px;
+}
+
+/* Input + add button wrapper */
+ol {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+/* Input */
+input[type="text"] {
+    width: calc(100% - 80px);
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+input[type="text"]:focus {
+    border-color: #667eea;
+}
+
+/* Add button */
+#add-task-btn {
+    padding: 10px 16px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#add-task-btn:hover {
+    background: #5a67d8;
+}
+
+/* Task item */
+li {
+    background: #f7f7f7;
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 14px;
+}
+
+/* Buttons inside list */
+li button {
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Button colors */
+li button:nth-child(2) {
+    background: #e53e3e;
+    color: white;
+}
+
+li button:nth-child(3) {
+    background: #38a169;
+    color: white;
+}
+
+li button:nth-child(4) {
+    background: #3182ce;
+    color: white;
+}
+
+li button:hover {
+    opacity: 0.85;
+}
+

@@ -1,0 +1,74 @@
+/* Page centering */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f172a; /* dark navy */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container */
+#container {
+  background: #020617;
+  border: 3px solid #38bdf8;
+  border-radius: 16px;
+  padding: 30px 40px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.6);
+}
+
+/* Clock display */
+.clockDisplay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  color: #22c55e;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  padding: 15px;
+}
+
+.clockDisplay h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+}
+
+/* Buttons */
+.clockButtons {
+  width: 90px;
+  padding: 10px 0;
+  margin: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Individual button colors */
+#stopBtn {
+  background: #ef4444;
+  color: white;
+}
+
+#resumeBtn {
+  background: #22c55e;
+  color: black;
+}
+
+#resetBtn {
+  background: #fad027;
+  color: black;
+}
+
+/* Hover effects */
+.clockButtons:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}

@@ -1,0 +1,15 @@
+button {
+  color: black;
+  background-color: lightgray;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 2px solid gray;
+}
+.counterContainer{
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.count-display{
+  font-size: 5rem;
+}
